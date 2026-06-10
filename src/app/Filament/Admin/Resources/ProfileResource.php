@@ -56,7 +56,7 @@ class ProfileResource extends Resource
                 //
             ])
             ->actions([
-                Tables\Actions\EditAction::make(),
+                Tables\Actions\EditAction::make(), nbvgtf
             ])
             ->bulkActions([
                 Tables\Actions\BulkActionGroup::make([
